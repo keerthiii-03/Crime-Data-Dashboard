@@ -1,0 +1,85 @@
+State,District,Crime_Type,Year,Crime_Count
+Tamil Nadu,Chennai,Theft,2018,1000
+Tamil Nadu,Chennai,Murder,2018,120
+Tamil Nadu,Chennai,Robbery,2018,280
+Tamil Nadu,Chennai,Assault,2018,450
+Tamil Nadu,Chennai,Theft,2019,1100
+Tamil Nadu,Chennai,Murder,2019,140
+Tamil Nadu,Chennai,Robbery,2019,320
+Tamil Nadu,Chennai,Assault,2019,480
+Tamil Nadu,Chennai,Theft,2020,1200
+Tamil Nadu,Chennai,Murder,2020,150
+Tamil Nadu,Chennai,Robbery,2020,350
+Tamil Nadu,Chennai,Assault,2020,500
+Tamil Nadu,Chennai,Theft,2021,1400
+Tamil Nadu,Chennai,Murder,2021,165
+Tamil Nadu,Chennai,Robbery,2021,400
+Tamil Nadu,Chennai,Assault,2021,540
+
+Karnataka,Bangalore,Theft,2018,1500
+Karnataka,Bangalore,Murder,2018,160
+Karnataka,Bangalore,Robbery,2018,390
+Karnataka,Bangalore,Assault,2018,600
+Karnataka,Bangalore,Theft,2019,1600
+Karnataka,Bangalore,Murder,2019,180
+Karnataka,Bangalore,Robbery,2019,410
+Karnataka,Bangalore,Assault,2019,650
+Karnataka,Bangalore,Theft,2020,1800
+Karnataka,Bangalore,Murder,2020,200
+Karnataka,Bangalore,Robbery,2020,450
+Karnataka,Bangalore,Assault,2020,700
+Karnataka,Bangalore,Theft,2021,1900
+Karnataka,Bangalore,Murder,2021,220
+Karnataka,Bangalore,Robbery,2021,500
+Karnataka,Bangalore,Assault,2021,750
+
+Kerala,Kochi,Theft,2018,700
+Kerala,Kochi,Murder,2018,60
+Kerala,Kochi,Robbery,2018,180
+Kerala,Kochi,Assault,2018,300
+Kerala,Kochi,Theft,2019,800
+Kerala,Kochi,Murder,2019,70
+Kerala,Kochi,Robbery,2019,200
+Kerala,Kochi,Assault,2019,320
+Kerala,Kochi,Theft,2020,900
+Kerala,Kochi,Murder,2020,80
+Kerala,Kochi,Robbery,2020,230
+Kerala,Kochi,Assault,2020,350
+Kerala,Kochi,Theft,2021,1000
+Kerala,Kochi,Murder,2021,95
+Kerala,Kochi,Robbery,2021,260
+Kerala,Kochi,Assault,2021,380
+
+Maharashtra,Mumbai,Theft,2018,2000
+Maharashtra,Mumbai,Murder,2018,240
+Maharashtra,Mumbai,Robbery,2018,560
+Maharashtra,Mumbai,Assault,2018,900
+Maharashtra,Mumbai,Theft,2019,2200
+Maharashtra,Mumbai,Murder,2019,260
+Maharashtra,Mumbai,Robbery,2019,600
+Maharashtra,Mumbai,Assault,2019,950
+Maharashtra,Mumbai,Theft,2020,2400
+Maharashtra,Mumbai,Murder,2020,280
+Maharashtra,Mumbai,Robbery,2020,650
+Maharashtra,Mumbai,Assault,2020,1000
+Maharashtra,Mumbai,Theft,2021,2600
+Maharashtra,Mumbai,Murder,2021,300
+Maharashtra,Mumbai,Robbery,2021,700
+Maharashtra,Mumbai,Assault,2021,1100
+
+Delhi,New Delhi,Theft,2018,1800
+Delhi,New Delhi,Murder,2018,210
+Delhi,New Delhi,Robbery,2018,480
+Delhi,New Delhi,Assault,2018,800
+Delhi,New Delhi,Theft,2019,2000
+Delhi,New Delhi,Murder,2019,230
+Delhi,New Delhi,Robbery,2019,520
+Delhi,New Delhi,Assault,2019,850
+Delhi,New Delhi,Theft,2020,2100
+Delhi,New Delhi,Murder,2020,250
+Delhi,New Delhi,Robbery,2020,560
+Delhi,New Delhi,Assault,2020,900
+Delhi,New Delhi,Theft,2021,2300
+Delhi,New Delhi,Murder,2021,270
+Delhi,New Delhi,Robbery,2021,600
+Delhi,New Delhi,Assault,2021,950
